@@ -1,0 +1,17 @@
+{
+  "name": "mfg-capa-8d-root-cause-analysis",
+  "displayName": "Giải quyết sự cố chất lượng và tìm nguyên nhân gốc bằng quy trình CAPA 8D",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/mfg-capa-8d-root-cause-analysis",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Giải quyết sự cố chất lượng và tìm nguyên nhân gốc bằng quy trình CAPA 8D - Áp dụng phương pháp 8 bước (8D - Eight Disciplines) kết hợp công cụ 5-Why | AI Skill Sản xuất & ISO",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill mfg-capa-8d-root-cause-analysis cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho mfg-capa-8d-root-cause-analysis"
+  ]
+}
